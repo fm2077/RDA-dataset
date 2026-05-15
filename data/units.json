@@ -1,0 +1,10 @@
+{
+    "hp": ["hp", "HP", "horsepower", "Horsepower", "BHP", "bhp", "SHP", "shp"],
+    "rpm": ["rpm", "RPM", "r.p.m.", "r/min", "rounds per minute"],
+    "lbs": ["lbs", "lb", "LB", "LBS", "pounds"],
+    "in": ["in", "IN", "inch", "inches", "\""],
+    "kg": ["kg", "KG", "kilogram", "kilograms"],
+    "kW": ["kW", "KW", "KW", "kilowatt", "kilowatts"],
+    "MW": ["MW", "mw", "megawatt", "megawatts"],
+    "tonne": ["tonne", "tonnes", "ton", "tons", "T"]
+}

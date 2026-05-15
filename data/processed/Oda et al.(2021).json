@@ -1,0 +1,12 @@
+{
+    "class": "Booster Air Compressor",
+    "OH": "Yes.",
+    "weight": "Empty Response",
+    "length": "Not found.",
+    "bearing_span": "Not found.",
+    "operating_speed": "The rotor operating speed is 29,000 rpm.",
+    "rated_power": "The power rating of the machine is 8.0 MW.",
+    "CS_1": "The first critical speed is approximately 0.1 (log decrement value).",
+    "CS_2": "Not found.",
+    "bearing": "Tilting pad journal bearing"
+}

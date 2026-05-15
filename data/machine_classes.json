@@ -1,0 +1,15 @@
+{
+    "CC": ["centrifugal compressor"],
+    "AC": ["axial compressor"],
+    "SC": ["screw compressor"],
+    "ST": ["steam turbine"],
+    "PT": ["power turbine"],
+    "GT": ["gas turbine"],
+    "EX": ["hot expander"],
+    "NX": ["nitric acid expander"],
+    "CP": ["centrifugal pump"],
+    "AP": ["axial pump"],
+    "TC": ["turbocharger"],
+    "MT": ["motor"],
+    "GN": ["generator"]
+}

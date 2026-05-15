@@ -1,0 +1,21 @@
+What is the turbomachinery class that is the SUBJECT of the rotordynamic analysis in this paper? If multiple machines are described in a train, identify only the one the analysis focuses on. Examples: centrifugal compressor, axial compressor, steam turbine, gas turbine, centrifugal pump, axial pump, power turbine, hot expander, nitric acid expander, motor, generator, turbocharger. State exactly as described in the paper.
+
+If a centrifugal compressor, is this an overhung compressor? Integrally geared centrifugal compressors ARE overhung by definition. Single stage centrifugal compressors ARE overhung by definition. If the paper describes an integrally geared compressor, answer yes. If not inferable, say not found.
+
+What is the rotor weight? State the numeric value and units. If not explicitly mentioned, say not found.
+
+What is the total rotor length? State the numeric value and units. If not explicitly mentioned, say not found.
+
+What is the bearing span? State the numeric value and units. If not explicitly mentioned, say not found.
+
+What is the rotor operating / rated / design speed? If a range is given, state both minimum and maximum with units. If a single value, state it with units.
+
+What is the power rating also known as the horsepower of the machine? State numeric value and units. If not explicitly mentioned, say not found.
+
+What is the first critical speed? Also called 1st critical, first resonance, or first eigenvalue. State numeric value and units. If an approximate value is given (e.g. "around", "approximately", "near", "about"), state it as approximate. Only say not found if no numeric value is mentioned at all.
+
+What is the second critical speed? Also called 2nd critical, 2nd resonance, or 2nd eigenvalue. State numeric value and units. If an approximate value is given (e.g. "around", "approximately", "near", "about"), state it as approximate. Only say not found if no numeric value is mentioned at all.
+
+What type of bearings does the rotor use? Examples: squeeze film damper, sleeve, pressure dam, tilting pad journal bearing, rolling element, magnetic. State exactly as described in the paper.
+
+

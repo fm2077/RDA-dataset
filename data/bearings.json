@@ -1,0 +1,14 @@
+{
+    "damper_bearing": ["squeeze film damper", "ISFD", "SFD", "damper"],
+    "hybrid_journal": ["fluid pivot", "hybrid journal"],
+    "tilting_pad": ["tilting pad"],
+    "elliptical": ["elliptical", "lemon"],
+    "lobe": ["lobe"],
+    "pressure_dam": ["pressure dam"],
+    "sleeve": ["sleeve", "plain"],  
+    "rolling_element": ["rolling element", "ball bearing", "roller", "angular contact"],
+    "magnetic": ["magnetic"],
+    "gas": ["gas", "air"],
+    "foil": ["foil"],    
+    "journal": ["journal"]    
+}

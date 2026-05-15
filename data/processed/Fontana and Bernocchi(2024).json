@@ -1,0 +1,12 @@
+{
+    "class": "Centrifugal compressor",
+    "OH": "Not found.",
+    "weight": "The rotor weight is 2072 lbs (940 kg).",
+    "length": "Not found.",
+    "bearing_span": "Not found.",
+    "operating_speed": "The rotor rated speed is 6500 rpm.",
+    "rated_power": "Not found.",
+    "CS_1": "The first critical speed is approximately 3600 cycles per minute (cpm).",
+    "CS_2": "Not found.",
+    "bearing": "The rotor uses journal bearings."
+}

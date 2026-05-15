@@ -1,0 +1,12 @@
+{
+    "class": "Generator",
+    "OH": "Not found.",
+    "weight": "The rotor weight is 14T.",
+    "length": "Not found.",
+    "bearing_span": "Not found.",
+    "operating_speed": "The rotor operating speed is 3000 rpm.",
+    "rated_power": "48 MW",
+    "CS_1": "The first critical speed is approximately 1700 rpm.",
+    "CS_2": "Not found.",
+    "bearing": "The type of bearings used by the rotor is not specified in the provided information."
+}

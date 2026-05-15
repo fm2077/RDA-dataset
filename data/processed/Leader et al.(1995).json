@@ -1,0 +1,12 @@
+{
+    "class": "steam turbine",
+    "OH": "Not found.",
+    "weight": "Not found.",
+    "length": "Not found.",
+    "bearing_span": "The bearing span is 73 inches.",
+    "operating_speed": "The rotor operating speed is 3,600 rpm.",
+    "rated_power": "3980 horsepower",
+    "CS_1": "The first critical speed is approximately 2400 rpm.",
+    "CS_2": "The second critical speed is not found.",
+    "bearing": "The rotor uses a four-pad tilting pad bearing and a squeeze film damper bearing."
+}

@@ -1,0 +1,12 @@
+{
+    "class": "CC",
+    "OH": "False",
+    "weight": "2200 lbs",
+    "length": "90.1 in",
+    "bearing_span": "65.0 in",
+    "operating_speed": "4400-4900 rpm",
+    "rated_power": "6200 hp",
+    "CS_1": "3850 rpm",
+    "CS_2": "5900 rpm",
+    "bearing": "tilting pad"
+}
