@@ -1,0 +1,6 @@
+outs:
+- md5: 620c6190f70af56b1f301cc8ad3b0bd5.dir
+  size: 10119483
+  nfiles: 5
+  hash: md5
+  path: archived
